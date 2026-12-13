@@ -1,0 +1,86 @@
+{
+  "schema_version": "tennis-genome-paper-capture-blocker-v1",
+  "capture_date_local": "2026-12-12",
+  "observation_time_local": "2026-12-12T18:07:37-05:00",
+  "target_date_local": "2026-12-13",
+  "production_eligible": false,
+  "counts": {
+    "scheduled": 5,
+    "eligible": 0,
+    "predicted": 0,
+    "frozen": 0,
+    "skipped_or_blocked": 5,
+    "exact_start_verified": 2,
+    "start_time_unresolved": 3
+  },
+  "events": [
+    {
+      "tour": "ATP",
+      "event": "Next Gen ATP Finals",
+      "round": "Final",
+      "player_a": "Martin Landaluce",
+      "player_b": "Darwin Blanch",
+      "scheduled_local": "2026-12-13 17:00 Jeddah local",
+      "source_url": "https://www.nextgenatpfinals.com/en",
+      "blocker": "No authenticated, chronological full-stack player state is available for this event; no ATP web-shadow calculation route is currently supported."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "round": "Qualifying final",
+      "player_a": "Aneta Kucmova",
+      "player_a_id": "324656",
+      "player_b": "Min Liu",
+      "player_b_id": "316191",
+      "scheduled_local": "2026-12-13 10:30 CET",
+      "scheduled_utc": "2026-12-13T09:30:00Z",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "WTA 125 group 1072 is absent from the frozen Web Shadow intake configuration and level map."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "round": "Qualifying final",
+      "player_a": "Mina Hodzic",
+      "player_a_id": "326113",
+      "player_b": "Liv Boulard",
+      "player_b_id": "332164",
+      "scheduled_local": "Followed by; exact time not published in WTA API",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "WTA 125 group 1072 is absent from the frozen Web Shadow intake configuration and level map; exact start is unresolved."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "round": "Qualifying final",
+      "player_a": "Diana Martynov",
+      "player_a_id": "328625",
+      "player_b": "Tina Smith",
+      "player_b_id": "326908",
+      "scheduled_local": "Followed by; exact time not published in WTA API",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "WTA 125 group 1072 is absent from the frozen Web Shadow intake configuration and level map; exact start is unresolved."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "round": "Qualifying final",
+      "player_a": "Aneta Laboutkova",
+      "player_a_id": "325291",
+      "player_b": "Ekaterina Kazionova",
+      "player_b_id": "323244",
+      "scheduled_local": "Followed by; exact time not published in WTA API",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "WTA 125 group 1072 is absent from the frozen Web Shadow intake configuration and level map; exact start is unresolved."
+    }
+  ],
+  "workflow_check": {
+    "workflow": "WTA Web Shadow Intake",
+    "run_id": 49037986954,
+    "run_url": "https://github.com/AidanDCM/Tennis-Genome-/actions/runs/49037986954",
+    "conclusion": "success",
+    "result": "No eligible unseen matches in the frozen intake window.",
+    "artifact_id": 16644195432,
+    "artifact_sha256": "43e68f1b6df2d0282d1c834b5d2f9dc67c128978d3333f0eec4c7f59129988b9"
+  }
+}

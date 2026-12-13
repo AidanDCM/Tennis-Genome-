@@ -1,0 +1,85 @@
+{
+  "schema_version": "simple-logit-paper-settlement-v1",
+  "record_type": "PAPER_ONLY_CHALLENGER_SETTLEMENT",
+  "cohort": "PAPER_ONLY_STALE_HISTORY_CHALLENGER",
+  "production_eligible": false,
+  "formal_forward_eligible": false,
+  "match_id": "web:wta:1074:2026:LS001",
+  "match": {
+    "tournament": "Prudential Hong Kong Tennis Open",
+    "round": "F",
+    "player_a": "Claire Liu",
+    "player_a_canonical_id": "wta:id:214906",
+    "player_a_official_source_id": "323966",
+    "player_b": "Alexandra Eala",
+    "player_b_canonical_id": "wta:id:223253",
+    "player_b_official_source_id": "330332",
+    "winner": "Claire Liu",
+    "winner_side": "A",
+    "score": "6-3 6-0",
+    "terminal_status": "COMPLETED"
+  },
+  "chronology": {
+    "github_pr_number": 420,
+    "github_merge_commit": "83b2eb2a7216139826180f5ccba26389ac37b543",
+    "github_merged_at": "2026-11-07T21:21:38Z",
+    "base_prediction_committed_at": "2026-11-07T21:13:18.331169Z",
+    "rank_prediction_committed_at": "2026-11-07T21:17:45.096454Z",
+    "actual_start": "2026-11-08T02:48:47.867-05:00",
+    "actual_start_source_field": "WTA API MatchTimeStamp",
+    "result_observed_at": "2026-11-08T10:45:27Z",
+    "merge_preceded_actual_start": true,
+    "both_predictions_preceded_merge": true,
+    "predictions_preceded_actual_start": true
+  },
+  "evidence": {
+    "official_match_source_url": "https://api.wtatennis.com/tennis/tournaments/1074/2026/matches",
+    "official_source_artifact_id": 16644195432,
+    "official_source_artifact_sha256": "43e68f1b6df2d0282d1c834b5d2f9dc67c128978d3333f0eec4c7f59129988b9",
+    "official_source_observed_at": "2026-12-12T18:04:48-05:00",
+    "official_match_list_sha256": "13618b1f1ccb55a4e6c4b832134e19e20c6353eb999ac025807c4d53031241a3",
+    "official_result_record_sha256": "0818137ae07042ef6bc93741e689970c3895256816e96628fdf300cae711a9cd",
+    "prediction_record_sha256": "257608990b38b6a576ccc6c8586f535ce4244d1d70865064a8659c1cd407967a",
+    "base_prediction_record_sha256": "c08930790279ec12c1b23c583e3a02cf21bb069c4c8c608c3ee2e1801bebecc6",
+    "rank_prediction_record_sha256": "1dd5c2bb8ccc928a532be401ea66d9caecdb09031f4aafe9c9a11501f21e4ba2",
+    "rank_evidence_record_sha256": "47d36b89b8648d689a2076b0d51865082c3540458ec9dcba335d8e8cd18066d4"
+  },
+  "sample_size": 1,
+  "scoring": {
+    "outcome_a": 1,
+    "champion": {
+      "p_player_a": 0.3914357777299823,
+      "pick": "Alexandra Eala",
+      "accuracy": 0,
+      "brier_score": 0.37035041262711155,
+      "log_loss": 0.9379338185657223,
+      "calibration_residual_y_minus_p": 0.6085642222700177
+    },
+    "base": {
+      "p_player_a": 0.3451272434981994,
+      "pick": "Alexandra Eala",
+      "accuracy": 0,
+      "brier_score": 0.4288583272082667,
+      "log_loss": 1.0638421082148828,
+      "calibration_residual_y_minus_p": 0.6548727565018007,
+      "paired_delta_vs_champion_brier": 0.05850791458115515,
+      "paired_delta_vs_champion_log_loss": 0.1259082896491605
+    },
+    "rank": {
+      "p_player_a": 0.2840783718611033,
+      "pick": "Alexandra Eala",
+      "accuracy": 0,
+      "brier_score": 0.5125437776370487,
+      "log_loss": 1.2585051216327254,
+      "calibration_residual_y_minus_p": 0.7159216281388967,
+      "paired_delta_vs_champion_brier": 0.14219336500993715,
+      "paired_delta_vs_champion_log_loss": 0.3205713030670031
+    }
+  },
+  "limitations": [
+    "One WTA final is descriptive only and cannot estimate general performance.",
+    "All records use pinned public history through 2026-06-02 and are paper-only.",
+    "This challenger cohort is separate from formal FULL-STACK-FORWARD evidence.",
+    "Existing prediction records were not modified."
+  ]
+}
