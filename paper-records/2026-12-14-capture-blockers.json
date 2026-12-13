@@ -1,0 +1,106 @@
+{
+  "schema_version": "tennis-genome-paper-capture-blocker-v1",
+  "capture_date_local": "2026-12-13",
+  "observation_time_local": "2026-12-13T18:01:45-05:00",
+  "target_date_local": "2026-12-14",
+  "production_eligible": false,
+  "counts": {
+    "scheduled": 5,
+    "eligible": 0,
+    "predicted": 0,
+    "frozen": 0,
+    "skipped_or_blocked": 5,
+    "exact_start_verified": 0,
+    "start_time_unresolved": 5
+  },
+  "events": [
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "round": "R32",
+      "player_a": "Emma Lene",
+      "player_a_id": "324970",
+      "player_b": "Maria Timofeeva",
+      "player_b_id": "328896",
+      "scheduled_local": "2026-12-14; order listed as followed by; exact time unavailable",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "Exact start time is unverified; WTA125 event group 1072 is outside the frozen WTA Web Shadow intake configuration and level map; complete current authenticated Tennis Genome state is unavailable."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "round": "R32",
+      "player_a": "Mariam Bolkvadze",
+      "player_a_id": "320592",
+      "player_b": "Liv Boulard",
+      "player_b_id": "332164",
+      "scheduled_local": "2026-12-14; order listed as followed by; exact time unavailable",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "Exact start time is unverified; WTA125 event group 1072 is outside the frozen WTA Web Shadow intake configuration and level map; complete current authenticated Tennis Genome state is unavailable."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "round": "R32",
+      "player_a": "Lisa Pigato",
+      "player_a_id": "328193",
+      "player_b": "Aneta Laboutkova",
+      "player_b_id": "325291",
+      "scheduled_local": "2026-12-14; order listed as followed by; exact time unavailable",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "Exact start time is unverified; WTA125 event group 1072 is outside the frozen WTA Web Shadow intake configuration and level map; complete current authenticated Tennis Genome state is unavailable."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "round": "R32",
+      "player_a": "Berfu Cengiz",
+      "player_a_id": "322450",
+      "player_b": "Aneta Kucmova",
+      "player_b_id": "324656",
+      "scheduled_local": "2026-12-14; order listed as followed by; exact time unavailable",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "Exact start time is unverified; WTA125 event group 1072 is outside the frozen WTA Web Shadow intake configuration and level map; complete current authenticated Tennis Genome state is unavailable."
+    },
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "round": "R32",
+      "player_a": "Jenny Lim",
+      "player_a_id": "331215",
+      "player_b": "Lucrezia Stefanini",
+      "player_b_id": "323149",
+      "scheduled_local": "2026-12-14; order listed as followed by; exact time unavailable",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "blocker": "Exact start time is unverified; WTA125 event group 1072 is outside the frozen WTA Web Shadow intake configuration and level map; complete current authenticated Tennis Genome state is unavailable."
+    }
+  ],
+  "source_checks": {
+    "official_wta_matches_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+    "official_tournament_order_of_play_url": "https://www.openblslimoges.fr/programme-des-matchs/",
+    "official_tournament_schedule_url": "https://www.openblslimoges.fr/le-tirage-au-sort-a-rendu-son-verdict/",
+    "official_tournament_schedule_observation": "Tournament organizer confirms main draw begins Monday 2026-12-14. Its programme page says the definitive daily order is published the previous day from 17:00 local, but no match-time listing was exposed in the checked page at capture; WTA match rows were marked Unscheduled and NotBefore=Followed By.",
+    "api_tennis": "Not called; trial window ended 2026-11-12.",
+    "atp": "No ATP singles fixtures found for the target date in the official ATP calendar check."
+  },
+  "workflow_check": {
+    "workflow": "WTA Web Shadow Intake",
+    "run_id": 49176104196,
+    "run_url": "https://github.com/AidanDCM/Tennis-Genome-/actions/runs/49176104196",
+    "conclusion": "success",
+    "result": "No eligible unseen matches in the frozen intake window; downstream bind, verify, commit, PR, CI, merge, and freeze steps skipped.",
+    "artifact_id": 16701679201,
+    "artifact_sha256": "288bfeab02f9e84d1877f7df0c14c38e9ce17cb94205f7f7cd7a98cd2a84fab6"
+  },
+  "cohort_note": "No probability was generated. This is an operational capture blocker record only, not a prediction or prospective observation."
+}
