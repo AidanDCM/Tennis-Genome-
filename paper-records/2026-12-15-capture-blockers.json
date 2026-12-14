@@ -1,0 +1,139 @@
+{
+  "schema_version": "tennis-genome-paper-capture-blocker-v1",
+  "capture_date_local": "2026-12-14",
+  "observation_time_local": "2026-12-14T17:59:55-05:00",
+  "target_date_local": "2026-12-15",
+  "production_eligible": false,
+  "counts": {
+    "scheduled": 6,
+    "eligible": 0,
+    "predicted": 0,
+    "frozen": 0,
+    "skipped_or_blocked": 6,
+    "exact_start_verified": 1,
+    "start_time_unresolved": 5,
+    "raw_target_rows_including_doubles": 7,
+    "doubles_excluded": 1,
+    "atp_tour_singles": 0
+  },
+  "events": [
+    {
+      "tour": "WTA",
+      "event": "Open BLS de Limoges (WTA 125)",
+      "event_group_id": 1072,
+      "level": "WTA 125",
+      "surface": "indoor hard",
+      "source_url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+      "fixtures": [
+        {
+          "match_id": "web:wta:1072:2026:LS017",
+          "wta_match_id": "LS017",
+          "round": "R32",
+          "player_a": {"name": "Mia Ristic", "canonical_id": "wta:id:330926", "official_id": "330926", "seed": null},
+          "player_b": {"name": "Polina Iatcenko", "canonical_id": "wta:id:330466", "official_id": "330466", "seed": null},
+          "scheduled_start_local": "2026-12-15T10:00:00+01:00",
+          "start_time_source_text": "Starting at 10:00 AM",
+          "start_status": "verified_schedule_time",
+          "source_match_state": "U"
+        },
+        {
+          "match_id": "web:wta:1072:2026:LS018",
+          "wta_match_id": "LS018",
+          "round": "R32",
+          "player_a": {"name": "Alice Tubello", "canonical_id": "wta:id:325406", "official_id": "325406", "seed": null},
+          "player_b": {"name": "Jil Teichmann", "canonical_id": "wta:id:320926", "official_id": "320926", "seed": null},
+          "scheduled_start_local": null,
+          "not_before_local": "2026-12-15T12:30:00+01:00",
+          "start_time_source_text": "Not before 12:30 PM",
+          "start_status": "actual_start_unresolved_not_before_constraint_known",
+          "source_match_state": "U"
+        },
+        {
+          "match_id": "web:wta:1072:2026:LS030",
+          "wta_match_id": "LS030",
+          "round": "R32",
+          "player_a": {"name": "Greet Minnen", "canonical_id": "wta:id:321454", "official_id": "321454", "seed": null},
+          "player_b": {"name": "Gina Feistel", "canonical_id": "wta:id:331290", "official_id": "331290", "seed": null},
+          "scheduled_start_local": null,
+          "start_time_source_text": "Followed By",
+          "start_status": "unresolved_unscheduled",
+          "source_match_state": "U"
+        },
+        {
+          "match_id": "web:wta:1072:2026:LS025",
+          "wta_match_id": "LS025",
+          "round": "R32",
+          "player_a": {"name": "Samira De Stefano", "canonical_id": "wta:id:331491", "official_id": "331491", "seed": null},
+          "player_b": {"name": "Ekaterine Gorgodze", "canonical_id": "wta:id:314660", "official_id": "314660", "seed": null},
+          "scheduled_start_local": null,
+          "start_time_source_text": "Followed By",
+          "start_status": "unresolved_unscheduled",
+          "source_match_state": "U"
+        },
+        {
+          "match_id": "web:wta:1072:2026:LS016",
+          "wta_match_id": "LS016",
+          "round": "R32",
+          "player_a": {"name": "Ekaterina Alexandrova", "canonical_id": "wta:id:319007", "official_id": "319007", "seed": 1},
+          "player_b": {"name": "Weronika Falkowska", "canonical_id": "wta:id:325750", "official_id": "325750", "seed": null},
+          "scheduled_start_local": null,
+          "start_time_source_text": "Followed By",
+          "start_status": "unresolved_unscheduled",
+          "source_match_state": "U"
+        },
+        {
+          "match_id": "web:wta:1072:2026:LS027",
+          "wta_match_id": "LS027",
+          "round": "R32",
+          "player_a": {"name": "Anna-Lena Friedsam", "canonical_id": "wta:id:319091", "official_id": "319091", "seed": null},
+          "player_b": {"name": "Tamara Korpatsch", "canonical_id": "wta:id:319571", "official_id": "319571", "seed": 3},
+          "scheduled_start_local": null,
+          "start_time_source_text": "Followed By",
+          "start_status": "unresolved_unscheduled",
+          "source_match_state": "U"
+        }
+      ],
+      "excluded_target_row": {
+        "wta_match_id": "LD004",
+        "draw_match_type": "D",
+        "reason": "Doubles row; singles-only capture scope."
+      },
+      "missing_or_unverified_calculator_inputs": [
+        "complete authenticated production bundle for current T0 state",
+        "time-legal current ranking and ranking points at capture time",
+        "chronological Elo/rating state",
+        "age, height and handedness from verified player profiles",
+        "opponent-adjusted serve/return and point-level rates as of capture time",
+        "recent-form and surface-specific history as of capture time",
+        "workload, rest and prior match durations before each start",
+        "chronological head-to-head state",
+        "other exact feature provenance and source freshness required by the sealed production calculator",
+        "exact start times for the four rows marked Followed By"
+      ],
+      "route_blocker": "WTA125 group 1072 is absent from web-shadow/intake-config.json and the frozen WTA Web Shadow level map. The frozen production route has no authenticated current Tennis Genome bundle for these matches. No calculator route can be used without inventing or substituting state."
+    }
+  ],
+  "source_capture": {
+    "provider": "Official WTA public match endpoint",
+    "url": "https://api.wtatennis.com/tennis/tournaments/1072/2026/matches",
+    "observed_at_local": "2026-12-14T17:59:55-05:00",
+    "provider_last_updated": "2026-12-14T14:34:05.33-05:00",
+    "local_normalized_json_sha256": "BB294334384FA622C54C9B1B1F3CA11F0E4687511452627E23676E64D7065BA0",
+    "note": "The SHA-256 is over the locally serialized JSON snapshot, not asserted to be the provider's original response-byte digest."
+  },
+  "atp_schedule_check": {
+    "source_url": "https://www.atptour.com/-/media/files/media-guide/2026/2026-atp-media-guide-full.pdf#page=15",
+    "result": "No ATP Tour event scheduled on 2026-12-15; the official December calendar lists Next Gen ATP Finals as the December event. This check does not claim ATP Challenger coverage."
+  },
+  "web_shadow_intake_check": {
+    "workflow": "WTA Web Shadow Intake",
+    "run_id": 49414970177,
+    "run_url": "https://github.com/AidanDCM/Tennis-Genome-/actions/runs/49414970177",
+    "conclusion": "success",
+    "result": "No eligible unseen matches in frozen intake window; no slate, prediction, or freeze was produced.",
+    "artifact_id": 16818633648,
+    "artifact_sha256": "b1649672342f41f1aeeadb320ce162862eaddccddf352ecae597cd2a21a69afe"
+  },
+  "retained_data_policy": "API-Tennis trial expired 2026-11-12; no API-Tennis call was made. The retained 2026-10-30 standings were not treated as current December rankings.",
+  "cohort_note": "This is a paper capture/blocker record only. It is not a prediction, a formal FULL-STACK-FORWARD observation, or a stale-history Web Shadow prediction. No sportsbook data or outcomes were used."
+}
